@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">《鱼影》主人公角色设定：林深</title>
+  <desc id="desc">黑白悬疑漫剧角色设定图。林深，三十多岁的退役警察，穿深色长风衣，手持钓竿，胸前别着旧警徽，红色浮漂点缀。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101419"/><stop offset=".55" stop-color="#20272b"/><stop offset="1" stop-color="#080b0e"/></linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#343b3e"/><stop offset=".5" stop-color="#171d20"/><stop offset="1" stop-color="#090d10"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d2c8b9"/><stop offset="1" stop-color="#837c73"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#263438" stop-opacity=".2"/><stop offset="1" stop-color="#080c0f" stop-opacity=".9"/></linearGradient>
+    <pattern id="grain" width="42" height="42" patternUnits="userSpaceOnUse"><circle cx="5" cy="8" r=".8" fill="#d5d0c4" opacity=".15"/><circle cx="30" cy="25" r=".7" fill="#d5d0c4" opacity=".1"/><path d="M14 37h5" stroke="#fff" opacity=".06"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <rect width="900" height="1200" fill="url(#grain)"/>
+  <path d="M0 812 Q180 780 360 815T900 800V1200H0Z" fill="url(#water)"/>
+  <g fill="none" stroke="#93a0a0" opacity=".18"><path d="M40 861q120-20 240 0t250 0 300 0"/><path d="M80 911q90-13 180 0t180 0 210 0"/><path d="M8 1003q150-15 300 0t300 0 290 0"/><path d="M520 843q80-11 160 0t160 0"/></g>
+  <!-- fishing rod and line -->
+  <path d="M570 510 Q715 354 836 185 Q850 166 864 155" fill="none" stroke="#aeb5ad" stroke-width="5"/>
+  <path d="M864 155 Q816 349 812 620 Q810 740 782 818" fill="none" stroke="#bdc3b9" stroke-width="1.5" opacity=".7"/>
+  <g transform="translate(0 5)">
+    <!-- boots and trousers -->
+    <path d="M360 825l-5 188q-5 26-28 48l-4 22h114l8-21-19-24 13-208z" fill="#101518" stroke="#667071" stroke-width="3"/>
+    <path d="M468 823l24 188q3 27 25 48l6 23H405l-7-20 18-25-3-208z" fill="#151b1e" stroke="#667071" stroke-width="3"/>
+    <path d="M325 1060h124l-5 30H315zM512 1060h116l5 30H510z" fill="#090c0e" stroke="#747b77" stroke-width="3"/>
+    <path d="M335 1076h105M525 1076h95" stroke="#a7a69c" stroke-width="2" opacity=".7"/>
+    <!-- coat silhouette -->
+    <path d="M383 378 Q337 390 315 442L282 598 319 626 339 550 321 818Q403 852 532 817L510 555 548 630 584 604 544 437Q527 393 482 379L455 360H411Z" fill="url(#coat)" stroke="#747b79" stroke-width="4"/>
+    <!-- shoulders/collar -->
+    <path d="M382 387l39 42 32-49 32 19-28 75-47-21-44 35-31-65z" fill="#252c2e" stroke="#89908a" stroke-width="3"/>
+    <path d="M421 428l34-48 18 39-19 73-36-40-29 17z" fill="#111619" stroke="#69716f" stroke-width="2"/>
+    <!-- shirt -->
+    <path d="M420 431l35 18 20-20 16 82-33 42-49-39z" fill="#252b2c" stroke="#69716f" stroke-width="2"/>
+    <path d="M454 454l-7 130" stroke="#858b84" stroke-width="2" opacity=".7"/>
+    <!-- coat seam and buttons -->
+    <path d="M359 516l-19 264M498 508l15 286M371 648q55 19 112 0" fill="none" stroke="#67706f" stroke-width="2" opacity=".7"/>
+    <g fill="#a8a99e"><circle cx="455" cy="610" r="3"/><circle cx="458" cy="658" r="3"/><circle cx="461" cy="706" r="3"/></g>
+    <!-- belt and gear -->
+    <path d="M331 794q92 25 190 1l4 24q-95 29-197 1z" fill="#101416" stroke="#737b78" stroke-width="2"/>
+    <path d="M416 801h26v18h-26z" fill="#b2aa95"/><circle cx="429" cy="810" r="4" fill="#252a29"/>
+    <path d="M352 806l-10 57 45 4 2-55z" fill="#111619" stroke="#69716f" stroke-width="2"/>
+    <!-- arm and hand on rod -->
+    <path d="M514 451q30 10 42 45l39 104-31 20-54-89-22-52z" fill="#22292b" stroke="#737b79" stroke-width="3"/>
+    <path d="M570 590l27-7 22 17-8 22-25 2-21-13z" fill="url(#skin)" stroke="#4b4c48" stroke-width="2"/>
+    <path d="M608 598l18-46" stroke="#c5c6b8" stroke-width="4"/>
+    <!-- other arm -->
+    <path d="M326 465q-25 15-32 49l-25 101 29 18 49-93 17-48z" fill="#202729" stroke="#737b79" stroke-width="3"/>
+    <path d="M277 608l-20 10-6 24 19 15 24-13 8-19z" fill="url(#skin)" stroke="#4b4c48" stroke-width="2"/>
+    <!-- head and neck -->
+    <path d="M400 354l2 42 54 28 43-34-4-55z" fill="url(#skin)" stroke="#53524d" stroke-width="3"/>
+    <path d="M374 271q5-83 82-86 78 0 90 83l-13 86q-17 63-74 69-54-10-74-62z" fill="url(#skin)" stroke="#c2b9a9" stroke-width="3"/>
+    <!-- hair -->
+    <path d="M374 307q-23-73 14-111 25-35 77-31 65 3 81 58 8 29 0 70l-18-29-7-43q-46 17-92-4-13 33-47 44z" fill="#171b1d" stroke="#626865" stroke-width="3"/>
+    <path d="M384 218q28-37 74-35M469 184q38 5 55 31" fill="none" stroke="#92958c" stroke-width="4" opacity=".5"/>
+    <!-- face shadows, eyes, scar -->
+    <path d="M390 296q22-16 43-2M464 294q23-14 43 2" fill="none" stroke="#343735" stroke-width="5"/>
+    <path d="M398 302l24 2M472 302l23-1" stroke="#111515" stroke-width="4"/>
+    <path d="M447 303l-8 37 15 6" fill="none" stroke="#655f56" stroke-width="3"/>
+    <path d="M419 366q23 10 47-2" fill="none" stroke="#302f2b" stroke-width="4"/>
+    <path d="M491 322l13 22-9 12" fill="none" stroke="#ece0ca" stroke-width="2" opacity=".7"/>
+    <path d="M389 327q4 39 22 56" fill="none" stroke="#5d5a53" stroke-width="6" opacity=".35"/>
+    <!-- old badge -->
+    <path d="M492 542l22 10-4 27-19 14-18-15 1-25z" fill="#b3a789" stroke="#e1d7bc" stroke-width="2"/>
+    <path d="M492 550l8 9-8 13-8-13z" fill="#343a38"/><circle cx="492" cy="562" r="2" fill="#d9cfb2"/>
+    <!-- red fishing float accent -->
+    <g filter="url(#glow)"><path d="M782 815q-10 15 0 27 10-12 0-27z" fill="#c5473e"/><circle cx="782" cy="828" r="3" fill="#f2a08a"/></g>
+  </g>
+  <!-- atmosphere -->
+  <circle cx="704" cy="286" r="72" fill="#c4c6b7" opacity=".07"/>
+  <path d="M0 824q130-38 270 0t290 0 340 0" fill="none" stroke="#d0d0c1" stroke-width="2" opacity=".28"/>
+  <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#e6e2d7">
+    <text x="58" y="82" font-size="25" letter-spacing="8" opacity=".72">原创漫剧角色设定</text>
+    <text x="52" y="166" font-size="76" font-weight="700" letter-spacing="14">林深</text>
+    <text x="58" y="207" font-size="17" letter-spacing="5" fill="#b4b8af">LIN SHEN / THE ANGLER</text>
+    <path d="M58 232h198" stroke="#c94f43" stroke-width="4"/>
+    <text x="60" y="1120" font-size="20" letter-spacing="3">退役警察 · 沉默观察者 · 湖底旧案的幸存者</text>
+    <text x="60" y="1156" font-size="15" letter-spacing="2" fill="#9da5a2">标志物：旧警徽 / 旧钓竿 / 红色浮漂</text>
+  </g>
+  <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#c6cbc2" font-size="15" letter-spacing="2">
+    <path d="M568 519l98-42" stroke="#b5b9af" stroke-width="1"/><text x="673" y="474">旧警徽</text>
+    <path d="M783 831l48 32" stroke="#b5b9af" stroke-width="1"/><text x="833" y="873">红色浮漂</text>
+  </g>
+  <rect x="18" y="18" width="864" height="1164" fill="none" stroke="#a6aaa0" stroke-opacity=".32" stroke-width="2"/>
+</svg>
